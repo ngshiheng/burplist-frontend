@@ -23,7 +23,7 @@ def privacy() -> None:
 
     ### Privacy Policy
 
-    Your privacy is important to us. It is Burplist's policy to respect your privacy and comply with any applicable law and regulation regarding any personal information we may collect about you, including across our website, [https://burplist.com](https://burplist.com/), and other sites we own and operate.
+    Your privacy is important to us. It is Burplist's policy to respect your privacy and comply with any applicable law and regulation regarding any personal information we may collect about you, including across our website and other sites we own and operate.
 
 
     ### Information We Collect
@@ -99,9 +99,9 @@ def privacy() -> None:
 
     If you have previously agreed to us using your personal information for direct marketing purposes, you may change your mind at any time. We will provide you with the ability to unsubscribe from our email-database or opt out of communications. Please be aware we may need to request specific information from you to help us confirm your identity.
 
-    If you believe that any information we hold about you is inaccurate, out of date, incomplete, irrelevant, or misleading, please contact us using the details provided in this privacy policy. We will take reasonable steps to correct any information found to be inaccurate, incomplete, misleading, or out of date.
+    If you believe that any information we hold about you is inaccurate, out of date, incomplete, irrelevant, or misleading, please contact us. We will take reasonable steps to correct any information found to be inaccurate, incomplete, misleading, or out of date.
 
-    If you believe that we have breached a relevant data protection law and wish to make a complaint, please contact us using the details below and provide us with full details of the alleged breach. We will promptly investigate your complaint and respond to you, in writing, setting out the outcome of our investigation and the steps we will take to deal with your complaint. You also have the right to contact a regulatory body or data protection authority in relation to your complaint.
+    If you believe that we have breached a relevant data protection law and wish to make a complaint, please contact us and provide us with full details of the alleged breach. We will promptly investigate your complaint and respond to you, in writing, setting out the outcome of our investigation and the steps we will take to deal with your complaint. You also have the right to contact a regulatory body or data protection authority in relation to your complaint.
 
     ### Use of Cookies
 
@@ -117,11 +117,5 @@ def privacy() -> None:
 
     If required by law, we will get your permission or give you the opportunity to opt in to or opt out of, as applicable, any new uses of your personal information.
 
-    ### Contact Us
-
-    For any questions or concerns regarding your privacy, you may contact us using the following details:
-
-    Burplist
-    [hello@burplist.com](mailto:hello@burplist.com)
     """, lstrip=True,
     )
